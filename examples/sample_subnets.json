@@ -1,0 +1,9 @@
+{
+  "base_cidr": "192.168.10.0/24",
+  "subnets": [
+    { "name": "LAN_USERS", "hosts": 60 },
+    { "name": "SERVERS", "hosts": 25 },
+    { "name": "MGMT", "hosts": 10 },
+    { "name": "WAN_LINKS", "hosts": 2 }
+  ]
+}
